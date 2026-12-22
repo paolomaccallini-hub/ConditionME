@@ -1,0 +1,49 @@
+Welcome to MAGMA v1.10 (linux)
+Using flags:
+	--gene-results /mnt/c/Users/macpa/OneDrive/Appunti/Genetics/Latest/ConditionME/Data/FUMA_MetaME/DME_1_MVP/magma.genes.raw
+	--gene-covar /mnt/c/Users/macpa/OneDrive/Appunti/Genetics/Latest/ConditionME/Data/gtex_v8_ts_avg_log2TPM.txt
+	--model direction-covar=greater condition-hide=Average analyse=list,Brain_Cerebellar_Hemisphere,Brain_Cerebellum,Brain_Frontal_Cortex_BA9,Brain_Cortex,Brain_Nucleus_accumbens_basal_ganglia,Brain_Anterior_cingulate_cortex_BA24,Brain_Caudate_basal_ganglia,Brain_Hypothalamus,Brain_Hippocampus,Brain_Amygdala,Brain_Putamen_basal_ganglia,Pituitary joint-pairs
+	--out /mnt/c/Users/macpa/OneDrive/Appunti/Genetics/Latest/ConditionME/Output/MetaME_DME_1_MVP_gtex_v8_54_jointpairs
+
+Start time is 20:24:48, Tuesday 22 Dec 2026
+
+Reading file /mnt/c/Users/macpa/OneDrive/Appunti/Genetics/Latest/ConditionME/Data/FUMA_MetaME/DME_1_MVP/magma.genes.raw... 
+	18909 genes read from file
+Loading gene-level covariates...
+Reading file /mnt/c/Users/macpa/OneDrive/Appunti/Genetics/Latest/ConditionME/Data/gtex_v8_ts_avg_log2TPM.txt... 
+	detected 55 variables in file (using all)
+	found 55 valid gene covariates, for 17280 genes defined in genotype data
+Processing missing values...
+	found 1629 genes not present in all input files: removing these from analysis
+	17280 genes remaining in analysis
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 55 gene covariates
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), one-sided, positive (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		sample size, log(sample size)
+		inverse mac, log(inverse mac)
+	conditioning on input variables (no output):
+		Average (covar)
+	restricting analysis to specified list
+	analysing all pairs of available variables
+
+	analysing models with two main variables per model (number of models: 66)
+	WARNING: analysis failed for model 7; could not invert variable design matrix: variables are collinear with each other
+	WARNING: analysis failed for model 15; could not invert variable design matrix: variables are collinear with each other
+	WARNING: analysis failed for model 16; could not invert variable design matrix: variables are collinear with each other
+	WARNING: analysis failed for model 28; could not invert variable design matrix: variables are collinear with each other
+	WARNING: analysis failed for model 29; could not invert variable design matrix: variables are collinear with each other
+	WARNING: analysis failed for model 31; could not invert variable design matrix: variables are collinear with each other
+	WARNING: analysis failed for model 46; could not invert variable design matrix: variables are collinear with each other
+	WARNING: analysis failed for model 64; could not invert variable design matrix: variables are collinear with each other
+	writing results to file /mnt/c/Users/macpa/OneDrive/Appunti/Genetics/Latest/ConditionME/Output/MetaME_DME_1_MVP_gtex_v8_54_jointpairs.gsa.out
+
+End time is 20:25:03, Tuesday 22 Dec 2026 (elapsed: 00:00:15)

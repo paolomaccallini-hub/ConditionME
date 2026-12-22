@@ -1,0 +1,6 @@
+.Rhistory
+.RData
+.Rproj.user/
+# private benchmark against FUMA's code
+Benchmark_step2.R
+Output/Benchmark_step2.tsv

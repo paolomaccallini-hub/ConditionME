@@ -1,0 +1,8 @@
+# MAGMA (v1.10, https://cncr.nl/research/magma/)
+#
+# Windows with the Linux build of MAGMA in WSL: exe is the WSL path, wsl: true
+# Linux or macOS (or the Windows build): exe is the native path, wsl: false
+#
+magma:
+  exe: "/mnt/c/magma/magma"
+  wsl: true
