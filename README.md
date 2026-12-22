@@ -70,7 +70,7 @@ The marginal MAGMA tissue analyses (FUMA v1.8.3, 54 GTEx v8 tissues) found 14 Bo
 
 **Table 2.** Step 2 outcomes for DME_1, against frontal cortex BA9 ($E_a$). Full results: [summary](Output/MetaME_DME_1_gtex_v8_54_my_step1_2_summary.tsv), [all pairs](Output/MetaME_DME_1_gtex_v8_54_my_step2.tsv).
 
-Frontal cortex (BA9) accounts for nearly all the other brain regions. Only the pituitary keeps part of its signal after conditioning, so two tissues are retained: frontal cortex and, with weaker evidence, the pituitary ([Figure 2](#figure-3)).
+Frontal cortex (BA9) accounts for nearly all the other brain regions. Only the pituitary keeps part of its signal after conditioning, so two tissues are retained: frontal cortex and, with weaker evidence, the pituitary ([Figure 3](#figure-3)).
 
 <a id="figure-3"></a>
 
@@ -90,7 +90,7 @@ Frontal cortex (BA9) accounts for nearly all the other brain regions. Only the p
 
 **Table 3.** Step 2 outcomes for DME_1 + MVP, against cerebellar hemisphere ($E_a$). Full results: [summary](Output/MetaME_DME_1_MVP_gtex_v8_54_my_step1_2_summary.tsv), [all pairs](Output/MetaME_DME_1_MVP_gtex_v8_54_my_step2.tsv).
 
-Cerebellar hemisphere is the only tissue retained ([Figure 4](#figure-3)). Unlike in DME_1, the pituitary does not survive.
+Cerebellar hemisphere is the only tissue retained ([Figure 4](#figure-4)). Unlike in DME_1, the pituitary does not survive.
 
 <a id="figure-4"></a>
 
