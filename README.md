@@ -6,7 +6,7 @@ The largest genome-wide association study (GWAS) of myalgic encephalomyelitis/ch
 
 Here we ask which of the tissues enriched for ME/CFS carry an independent signal. We used the MAGMA tissue analyses produced by FUMA (54 GTEx v8 tissues) for DecodeME (DME_1; 15,579 cases, 259,909 controls) and for its meta-analysis with the Million Veteran Program (DME_1 + MVP; 19,470 cases, 699,111 controls). To detect the independent brain associations, we adapted FUMA's within-dataset conditional analysis (step 2), a procedure originally developed for cell-type analysis.
 
-All 14 significant tissues in DME_1 and all 12 in DME_1 + MVP were brain regions or the pituitary. In DME_1, frontal cortex (BA9) explained the other brain regions, including the subcortical ones and the cerebellum; Pituitary was the other only independent signal. In DME_1 + MVP, cerebellar hemisphere was the only tissue retained. In both datasets the brain enrichment reduces to a single signal. Code, input data and results are included in this repository.
+All 14 significant tissues in DME_1 and all 12 in DME_1 + MVP were brain regions or the pituitary. In DME_1, frontal cortex (BA9) explained the other brain regions, including the subcortical ones and the cerebellum; Pituitary was the only other independent signal. In DME_1 + MVP, the cerebellar hemisphere was the only tissue retained. In both datasets, the brain enrichment reduces to a single signal. Code, input data and results are included in this repository.
 
 ## Methods
 
