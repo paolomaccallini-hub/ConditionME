@@ -15,12 +15,17 @@
 \usepackage{tabularx}
 \usepackage{array}
 \usepackage{caption}
-\usepackage{lscape}
 \usepackage[round,authoryear]{natbib}
 \usepackage[hidelinks]{hyperref}
 \usepackage{url}
 %
 \captionsetup{font=small,labelfont=bf}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
 \graphicspath{{../}{../Output/}}
 \newcommand{\lab}[1]{\texttt{#1}}   % labels of the step 2 output
 \newcommand{\code}[1]{\texttt{#1}}
@@ -28,7 +33,7 @@
 \newcolumntype{C}{>{\centering\arraybackslash}p}
 %
 \title{ConditionME: conditional tissue analysis of ME/CFS GWAS}
-\author{Paolo Maccallini\\[2pt]\small\url{https://github.com/paolomaccallini-hub/ConditionME}}
+\author{Paolo Maccallini\\[2pt]\small Independent researcher\\[2pt]\small\url{https://github.com/paolomaccallini-hub/ConditionME}}
 \date{December 2026}
 %
 \begin{document}
@@ -61,12 +66,12 @@ To help interpret the conditional analysis, we computed the Pearson correlation 
 %
 % Table 1 -----------------------------------------------------------------------
 %
-\begin{landscape}
-\begin{table}
+\begin{table}[tbp]
 \centering
-\footnotesize
-\renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\linewidth}{@{}C{1.7cm}C{1.1cm}C{1.1cm}C{1.1cm}C{1.1cm}C{2.0cm}C{2.6cm}C{1.2cm}X@{}}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}C{1.45cm}C{0.75cm}C{0.75cm}C{0.95cm}C{0.95cm}C{1.95cm}C{2.75cm}C{0.85cm}>{\raggedright\arraybackslash}X@{}}
 \toprule
 Condition & $PS_{a,b}$ & $PS_{b,a}$ & $p_{a,b}$ & $p_{b,a}$ & $E_a$ & $E_b$ & Retain & Comment \\
 \midrule
@@ -86,26 +91,22 @@ flip & $< 0.2$ & $\geq 0.2$ & -- & -- & -- & -- & -- & Checked on all remaining 
 \caption{Criteria for independence according to the forward selection described in \citet{Watanabe2019} for cell-type analysis. It is assumed $p_a < p_b$. Note that if $PS_{a,b} < 0.2$ and $PS_{b,a} \geq 0.2$, the roles of $a$ and $b$ are flipped. Rules are applied in the order in which they are presented in the table, as evident from the script \code{scripts/magma\_celltype/magma\_celltype.R} of the FUMA repository \citep{FUMAwebapp}. Note that these rules are different from the ones originally presented in \citet{Watanabe2019}: they have one more condition (condition 9) and conditions 8 and 9 of the script are different from condition 8 of the paper. Note also that condition 3 for $E_a$ is \lab{partial-joint} in the script and \lab{joint} in the tutorial of the FUMA website \citep{FUMAtutorial}.}
 \label{tab:rules}
 \end{table}
-\end{landscape}
 %
 % Figures 1 and 2 ---------------------------------------------------------------
 %
-\begin{landscape}
-\begin{figure}[p]
+\begin{figure}[tbp]
 \centering
-\includegraphics[width=\linewidth,height=0.85\textheight,keepaspectratio]{Flowchart_ConditionME.png}
+\includegraphics[width=\textwidth]{Flowchart_ConditionME.png}
 \caption{(A) MAGMA pipeline; in this repository the gene analysis comes from FUMA, and only the joint-pair regressions and step 2 are run. (B) FUMA step 2 as implemented in \code{FUMA\_my\_step2()}.}
 \label{fig:flow}
 \end{figure}
-\end{landscape}
 %
 \begin{figure}[tbp]
 \centering
-\includegraphics[width=0.75\textwidth]{Proportional_Significance.jpg}
+\includegraphics[width=0.6\textwidth]{Proportional_Significance.jpg}
 \caption{Proportional significance (Equation~\ref{eq:ps}) is a quadric (plotted by Wolfram Mathematica). The blue line is the level curve for a proportional significance of 0.2 (threshold used for the flip), the green one corresponds to 0.5 (threshold for partial-joint), the red one indicates a proportional significance of 0.8 (threshold for independence).}
 \label{fig:ps}
 \end{figure}
-\clearpage
 %
 \section{Results}
 %
@@ -113,7 +114,7 @@ The marginal MAGMA tissue analyses (FUMA v1.8.3, 54 GTEx v8 tissues) found 14 Bo
 %
 \subsection{DME\_1}
 %
-\begin{table}[htbp]
+\begin{table}[tbp]
 \centering
 \small
 \begin{tabularx}{\linewidth}{@{}lcX@{}}
@@ -132,7 +133,7 @@ Outcome & Condition & Tissues \\
 
 Frontal cortex (BA9) accounts for nearly all the other brain regions. Only the pituitary keeps part of its signal after conditioning, so two tissues are retained: frontal cortex and, with weaker evidence, the pituitary (Figure~\ref{fig:dme1}).
 %
-\begin{figure}[htbp]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=\textwidth]{MetaME_DME_1_gtex_v8_54_tissues.png}
 \caption{Marginal tissue enrichment for DME\_1, coloured by the outcome of step 2. Dashed line: Bonferroni threshold (54 tissues).}
@@ -141,7 +142,7 @@ Frontal cortex (BA9) accounts for nearly all the other brain regions. Only the p
 %
 \subsection{DME\_1 + MVP}
 %
-\begin{table}[htbp]
+\begin{table}[tbp]
 \centering
 \small
 \begin{tabularx}{\linewidth}{@{}lcX@{}}
@@ -159,7 +160,7 @@ Outcome & Condition & Tissues \\
 
 Cerebellar hemisphere is the only tissue retained (Figure~\ref{fig:dme1mvp}). Unlike in DME\_1, the pituitary does not survive.
 %
-\begin{figure}[htbp]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=\textwidth]{MetaME_DME_1_MVP_gtex_v8_54_tissues.png}
 \caption{As in Figure~\ref{fig:dme1}, for DME\_1 + MVP.}
@@ -168,20 +169,19 @@ Cerebellar hemisphere is the only tissue retained (Figure~\ref{fig:dme1mvp}). Un
 %
 % Correlation figures -----------------------------------------------------------
 %
-\begin{figure}[p]
+\begin{figure}[tbp]
 \centering
-\includegraphics[width=\textwidth]{GTEx_v8_tissue_correlation.png}
+\includegraphics[width=0.85\textwidth]{GTEx_v8_tissue_correlation.png}
 \caption{Pearson correlation between the expression profiles of the 54 GTEx v8 tissues, across genes, ordered by hierarchical clustering.}
 \label{fig:corall}
 \end{figure}
 %
-\begin{figure}[htbp]
+\begin{figure}[tbp]
 \centering
-\includegraphics[width=0.8\textwidth]{GTEx_v8_brain_pituitary_correlation.png}
+\includegraphics[width=0.65\textwidth]{GTEx_v8_brain_pituitary_correlation.png}
 \caption{Pearson correlation between the expression profiles of the 13 brain regions and the pituitary (GTEx v8). All pairs have $r > 0.87$.}
 \label{fig:corbrain}
 \end{figure}
-\clearpage
 %
 \section{Code and data availability}
 %
