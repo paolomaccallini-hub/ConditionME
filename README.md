@@ -98,7 +98,7 @@ Cerebellar hemisphere is the only tissue retained ([Figure 4](#figure-4)). Unlik
 
 **Figure 4.** As in Figure 3, for DME_1 + MVP.
 
-<a id="figure-4"></a>
+<a id="figure-5"></a>
 
 ![Correlation between GTEx v8 tissues](Output/GTEx_v8_tissue_correlation.png)
 
