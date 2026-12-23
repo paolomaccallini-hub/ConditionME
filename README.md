@@ -42,7 +42,7 @@ The file with tissue-level gene expression for the 54 GTEx tissues was downloade
 **Table 1.** Criteria for independence according to the forward selection described in ([Watanabe 2019](https://doi.org/10.1038/s41467-019-11181-1)) for cell-type analysis. It is assumed $p_a < p_b$. Note that if $PS_{a,b} < 0.2$ and $PS_{b,a} \geq 0.2$, the roles of $a$ and $b$ are flipped. Rules are applied in the order in which they are presented in the table, as evident from this script of the FUMA repository: [scripts/magma_celltype/magma_celltype.R](https://github.com/vufuma/FUMA-webapp/blob/master/scripts/magma_celltype/magma_celltype.R). Note that these rules are different from the ones originally presented in the paper ([Watanabe 2019](https://doi.org/10.1038/s41467-019-11181-1)): they have one more condition (condition 9) and conditions 8 and 9 of the script are different from condition 8 of the paper. Note also that condition 3 for $E_a$ is partial-joint in the script and joint in the tutorial of the FUMA website.
 
 <a id="figure-1"></a>
-![Flowchart of the analysis](Flowchart_ConditionME.svg)
+![Flowchart of the analysis](Flowchart_ConditionME.png)
 
 **Figure 1.** (A) MAGMA pipeline; in this repo the gene analysis comes from FUMA, and only the joint-pair regressions and step 2 are run. (B) FUMA step 2 as implemented in `FUMA_my_step2()`. 
 

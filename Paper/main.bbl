@@ -1,0 +1,68 @@
+\begin{thebibliography}{8}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[de~Leeuw et~al.(2015)de~Leeuw, Mooij, Heskes, and
+  Posthuma]{deLeeuw2015}
+Christiaan~A. de~Leeuw, Joris~M. Mooij, Tom Heskes, and Danielle Posthuma.
+\newblock {MAGMA}: generalized gene-set analysis of {GWAS} data.
+\newblock \emph{PLoS Computational Biology}, 11\penalty0 (4):\penalty0
+  e1004219, 2015.
+\newblock \doi{10.1371/journal.pcbi.1004219}.
+
+\bibitem[{FUMA developers}(2026{\natexlab{a}})]{FUMAtutorial}
+{FUMA developers}.
+\newblock {FUMA} tutorial: cell type specificity analysis.
+\newblock Website, 2026{\natexlab{a}}.
+\newblock URL \url{https://fuma.ctglab.nl/tutorial#celltype}.
+
+\bibitem[{FUMA developers}(2026{\natexlab{b}})]{FUMAwebapp}
+{FUMA developers}.
+\newblock {FUMA-webapp}: scripts/magma\_celltype/magma\_celltype.r.
+\newblock GitHub repository, commit e84286f, 2026{\natexlab{b}}.
+\newblock URL
+  \url{https://github.com/vufuma/FUMA-webapp/blob/e84286f/scripts/magma_celltype/magma_celltype.R}.
+
+\bibitem[{Genetics Delivery Team} and {DecodeME
+  Collaboration}(2025)]{DecodeME2025}
+{Genetics Delivery Team} and {DecodeME Collaboration}.
+\newblock Initial findings from the {DecodeME} genome-wide association study of
+  myalgic encephalomyelitis/chronic fatigue syndrome.
+\newblock medRxiv preprint, 2025.
+\newblock URL
+  \url{https://www.medrxiv.org/content/10.1101/2025.08.06.25333109v1}.
+
+\bibitem[Maccallini(2026)]{Maccallini2026}
+Paolo Maccallini.
+\newblock Biological insights from genome-wide association studies and whole
+  genome sequencing of myalgic encephalomyelitis/chronic fatigue syndrome.
+\newblock Research Square preprint, 2026.
+\newblock URL \url{https://www.researchsquare.com/article/rs-9702020/v1}.
+
+\bibitem[Verma et~al.(2024)Verma, Huffman, Rodriguez, et~al.]{Verma2024}
+Anurag Verma, Jennifer~E. Huffman, Alex Rodriguez, et~al.
+\newblock Diversity and scale: genetic architecture of 2068 traits in the {VA}
+  {M}illion {V}eteran {P}rogram.
+\newblock \emph{Science}, 385\penalty0 (6706):\penalty0 eadj1182, 2024.
+\newblock \doi{10.1126/science.adj1182}.
+
+\bibitem[Watanabe et~al.(2017)Watanabe, Taskesen, van Bochoven, and
+  Posthuma]{Watanabe2017}
+Kyoko Watanabe, Erdogan Taskesen, Arjen van Bochoven, and Danielle Posthuma.
+\newblock Functional mapping and annotation of genetic associations with
+  {FUMA}.
+\newblock \emph{Nature Communications}, 8:\penalty0 1826, 2017.
+\newblock \doi{10.1038/s41467-017-01261-5}.
+
+\bibitem[Watanabe et~al.(2019)Watanabe, Umi{\'c}evi{\'c}~Mirkov, de~Leeuw,
+  van~den Heuvel, and Posthuma]{Watanabe2019}
+Kyoko Watanabe, Ma{\v{s}}a Umi{\'c}evi{\'c}~Mirkov, Christiaan~A. de~Leeuw,
+  Martijn~P. van~den Heuvel, and Danielle Posthuma.
+\newblock Genetic mapping of cell type specificity for complex traits.
+\newblock \emph{Nature Communications}, 10:\penalty0 3222, 2019.
+\newblock \doi{10.1038/s41467-019-11181-1}.
+
+\end{thebibliography}
